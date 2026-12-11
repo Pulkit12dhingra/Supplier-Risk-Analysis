@@ -4,6 +4,7 @@ import random
 
 # Define random seed for reproducibility
 np.random.seed(42)
+random.seed(42)
 
 # Generate Supplier Data
 num_suppliers = 50
