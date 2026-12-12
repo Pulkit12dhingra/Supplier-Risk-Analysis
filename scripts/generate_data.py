@@ -2,8 +2,12 @@ import pandas as pd
 import numpy as np
 import random
 
-# Define random seed for reproducibility
-np.random.seed(42)
+# Define random seed for reproducibility. Part numbers, plant assignments and
+# review part numbers come from the standard library generator, so it is seeded
+# with the same value as NumPy.
+RANDOM_SEED = 42
+np.random.seed(RANDOM_SEED)
+random.seed(RANDOM_SEED)
 
 # Generate Supplier Data
 num_suppliers = 50
